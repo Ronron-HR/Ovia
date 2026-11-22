@@ -31,3 +31,7 @@
 /om                            /#om               301
 /kontakt/                      /#kontakt          301
 /kontakt                       /#kontakt          301
+
+# Midlertidig (302): /kort -> forsiden. Skift målet (2. kolonne) for at ændre destinationen; 302 gør, at browsere og Google ikke husker det.
+/kort/                         /                  302
+/kort                          /                  302

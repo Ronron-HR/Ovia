@@ -62,7 +62,7 @@ const lines = readFileSync('public/_redirects', 'utf8').split(/\r?\n/).filter((l
 const sources = new Set(lines.map((l) => l.trim().split(/\s+/)[0]))
 const targets = lines.map((l) => l.trim().split(/\s+/))
 for (const [from, to, code] of targets) {
-  check(code === '301', `${from}: ikke 301`)
+  check(code === '301' || (code === '302' && from.startsWith('/kort')), `${from}: ikke 301`)
   check(!sources.has(to) && !sources.has(to.split('#')[0]) && !sources.has(to.replace(/\/$/, '')), `${from} → ${to}: kæde (målet er selv en omdirigering)`)
   const base = to.split('#')[0]
   const file = base === '/' ? 'dist/index.html' : join('dist', base, 'index.html')
