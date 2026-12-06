@@ -2,6 +2,10 @@ import Cases from './pages/Cases.jsx'
 import PalmySpisested from './pages/cases/PalmySpisested.jsx'
 import Hjemmeside from './pages/Hjemmeside.jsx'
 import Home from './pages/Home.jsx'
+import OviaMetric from './pages/OviaMetric.jsx'
+import OviaMetricDeletion from './pages/OviaMetricDeletion.jsx'
+import OviaMetricPrivacy from './pages/OviaMetricPrivacy.jsx'
+import OviaMetricTerms from './pages/OviaMetricTerms.jsx'
 import Priser from './pages/Priser.jsx'
 
 /**
@@ -15,4 +19,8 @@ export const pages = {
   priser: Priser,
   cases: Cases,
   'case-palmy-spisested': PalmySpisested,
+  oviametric: OviaMetric,
+  'oviametric-privacy': OviaMetricPrivacy,
+  'oviametric-terms': OviaMetricTerms,
+  'oviametric-deletion': OviaMetricDeletion,
 }

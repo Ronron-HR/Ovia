@@ -126,7 +126,8 @@ check(!JSON.stringify(prices).toLowerCase().includes('"english"'), 'prices.json 
   const redirects = readFileSync(join('dist', '_redirects'), 'utf8')
   check(/^\/demoer\/?\s+\/cases\/\s+301/m.test(redirects), '_redirects sender ikke /demoer til /cases/')
   check(htmlOf('').includes('href="/cases/palmy-spisested/"'), 'forsiden linker ikke til Palmy-casen')
-  for (const [p, t] of text) if (!p.includes('privatlivspolitik')) check(!/\bdemo(er|sites?)?\b|fiktiv/i.test(t.replace(/<script[\s\S]*?<\/script>/g, '')), `rest af demo/fiktive eksempler i ${p}`)
+  // OviaMetric-siderne skal netop sige, at skærmbillederne er demodata med en fiktiv butik.
+  for (const [p, t] of text) if (!p.includes('privatlivspolitik') && !p.includes('oviametric')) check(!/\bdemo(er|sites?)?\b|fiktiv/i.test(t.replace(/<script[\s\S]*?<\/script>/g, '')), `rest af demo/fiktive eksempler i ${p}`)
   const palmy = htmlOf(join('cases', 'palmy-spisested'))
   const palmyText = flatOf(join('cases', 'palmy-spisested'))
   // Billeder: hver billedplads har et rigtigt billede (ikke filnavnet som pladsholder), og pladsholderne er de aftalte.

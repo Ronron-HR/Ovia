@@ -10,6 +10,10 @@ export const pageKeyByPath = {
   '/priser/': 'priser',
   '/cases/': 'cases',
   '/cases/palmy-spisested/': 'case-palmy-spisested',
+  '/oviametric/': 'oviametric',
+  '/oviametric/privacy/': 'oviametric-privacy',
+  '/oviametric/terms/': 'oviametric-terms',
+  '/oviametric/data-deletion/': 'oviametric-deletion',
 }
 
 /** Sidens kildefil: prerender.mjs finder dens JS-filer i byggets manifest og forhåndshenter dem. */
@@ -19,6 +23,10 @@ export const pageFiles = {
   priser: 'src/pages/Priser.jsx',
   cases: 'src/pages/Cases.jsx',
   'case-palmy-spisested': 'src/pages/cases/PalmySpisested.jsx',
+  oviametric: 'src/pages/OviaMetric.jsx',
+  'oviametric-privacy': 'src/pages/OviaMetricPrivacy.jsx',
+  'oviametric-terms': 'src/pages/OviaMetricTerms.jsx',
+  'oviametric-deletion': 'src/pages/OviaMetricDeletion.jsx',
 }
 
 /** Adressens sidenøgle, med eller uden efterstillet skråstreg. */

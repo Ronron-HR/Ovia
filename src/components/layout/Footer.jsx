@@ -1,3 +1,4 @@
+import { metricPaths } from '../../data/oviametric.js'
 import { contact, links, navLinks, paths } from '../../data/site.js'
 import Logo from '../ui/Logo.jsx'
 
@@ -8,7 +9,7 @@ const order = ['Ydelser', 'Priser', 'Cases']
 
 /** Footer uden skyline: logo, kontakt, links og ophavsret. */
 export default function Footer() {
-  const items = [...order.map((label) => navLinks.find((l) => l.label === label)), { label: 'Privatlivspolitik', href: paths.privatliv }]
+  const items = [...order.map((label) => navLinks.find((l) => l.label === label)), { label: 'OviaMetric', href: metricPaths.home }, { label: 'Privatlivspolitik', href: paths.privatliv }]
   return (
     <footer className="bg-surface">
       <div className="mx-auto grid max-w-[1440px] gap-6 px-5 pt-12 pb-10 md:grid-cols-[4fr_3fr_3fr_2fr] md:gap-10 md:px-14 md:pt-[72px] md:pb-14">

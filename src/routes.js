@@ -1,4 +1,5 @@
 import { seo } from './data/seo.js'
+import { metricPaths } from './data/oviametric.js'
 import { paths } from './data/site.js'
 
 /**
@@ -19,4 +20,8 @@ export const routes = [
   { path: paths.priser, page: 'priser', ...seo.priser },
   { path: paths.cases, page: 'cases', ...seo.cases },
   { path: paths.casePalmy, page: 'case-palmy-spisested', ...seo.casePalmy },
+  { path: metricPaths.home, page: 'oviametric', ...seo.oviametric },
+  { path: metricPaths.privacy, page: 'oviametric-privacy', ...seo.oviametricPrivacy },
+  { path: metricPaths.terms, page: 'oviametric-terms', ...seo.oviametricTerms },
+  { path: metricPaths.deletion, page: 'oviametric-deletion', ...seo.oviametricDeletion },
 ]

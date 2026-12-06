@@ -1,6 +1,7 @@
 import { cases } from './cases.js'
 import prices from './prices.json' with { type: 'json' }
 import { formatKr } from '../lib/calculate.js'
+import { METRIC_UPDATED, metricPaths } from './oviametric.js'
 import { contact, paths } from './site.js'
 
 /**
@@ -60,6 +61,32 @@ export const seo = {
       'Hjemmeside og SEO til Palmy Spisested, en vietnamesisk restaurant i Hjortshøj: bygget til mobilen, med lokal SEO, Google-profil og Search Console.',
     updated: CASES_UPDATED,
     ld: () => caseLd(cases[0]),
+  },
+  // OviaMetric (produktside og tre juridiske sider). Status: kun frontend med demodata; se src/data/oviametric.js.
+  oviametric: {
+    path: metricPaths.home,
+    title: 'OviaMetric: fortjeneste og økonomi for webshops | OviaSpecs',
+    description:
+      'OviaMetric er et økonomisk overblik for Shopify-webshops: fortjeneste, likviditet og annonceforbrug. Under udvikling; i dag findes en frontend med demodata.',
+    updated: METRIC_UPDATED,
+  },
+  oviametricPrivacy: {
+    title: 'Privatlivspolitik for OviaMetric | OviaSpecs',
+    description:
+      'Sådan vil OviaMetric behandle data fra Shopify og Meta: formål, tilladelser, opbevaring og sletning. Kun læseadgang. Produktet er under udvikling.',
+    updated: METRIC_UPDATED,
+  },
+  oviametricTerms: {
+    title: 'Brugsvilkår for OviaMetric | OviaSpecs',
+    description:
+      'Foreløbige brugsvilkår for OviaMetric: kun læseadgang, tal som beregninger, ingen oppetidsgaranti og aftalt pris. Produktet er under udvikling.',
+    updated: METRIC_UPDATED,
+  },
+  oviametricDeletion: {
+    title: 'Sletning af data i OviaMetric | OviaSpecs',
+    description:
+      'Sådan beder du om at få dine data i OviaMetric slettet, og hvordan du fjerner adgangen til din Meta- eller Shopify-konto. Skriv til kontakt@oviaspecs.com.',
+    updated: METRIC_UPDATED,
   },
 }
 
